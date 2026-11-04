@@ -1,0 +1,10 @@
+{
+  "version": "0.4.0",
+  "pop_size": 100,
+  "generations": 50,
+  "survival_rate": 0.5,
+  "mutation_enabled": true,
+  "mutation_rate": 0.05,
+  "mutation_sd": 0.15,
+  "seeds": [42, 7, 19, 88, 101, 256, 314, 500, 777, 999]
+}
