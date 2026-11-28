@@ -2,7 +2,7 @@
 
 A from-scratch Python simulator of a population evolving under selection and mutation. Each version is built to answer **one specific, falsifiable question** instead of piling on features.
 
-**Current version: v0.5.0** → full docs in [`EvoLab_v0.5/README.md`](EvoLab_v0.5/README.md)
+**Status: early stage.** **Current version: v0.5.0** → full docs in [`EvoLab_v0.5/README.md`](EvoLab_v0.5/README.md)
 
 ## The model (v0.5)
 
